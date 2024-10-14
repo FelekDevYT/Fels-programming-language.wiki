@@ -1,1 +1,1 @@
-[DOCUMENTATION](./docs/lang.md)
+[DOCUMENTATION](docs/lang.md)

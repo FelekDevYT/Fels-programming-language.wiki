@@ -1,1 +1,1 @@
-[DOCUMENTATION](lang.md)
+[DOCUMENTATION](master/docs/lang.md)
